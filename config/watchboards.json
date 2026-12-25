@@ -1,0 +1,1411 @@
+{
+  "version": 1,
+  "watchboards": [
+    {
+      "id": "ukraine-war",
+      "name": "俄乌战争",
+      "domain": "war",
+      "definition": {
+        "countries": [
+          "UA",
+          "RU"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "ukraine",
+          "russia",
+          "kyiv",
+          "kharkiv",
+          "donbas",
+          "crimea",
+          "zaporizhzhia",
+          "乌克兰",
+          "俄罗斯",
+          "基辅",
+          "顿巴斯",
+          "克里米亚",
+          "扎波罗热",
+          "украина",
+          "россия",
+          "киев",
+          "донбасс"
+        ],
+        "min_confidence": 0
+      },
+      "category": "conflict"
+    },
+    {
+      "id": "middle-east-conflict",
+      "name": "中东冲突",
+      "domain": "war",
+      "definition": {
+        "countries": [
+          "IL",
+          "PS",
+          "LB",
+          "IR",
+          "SY",
+          "YE",
+          "IQ",
+          "JO",
+          "SA"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "gaza",
+          "israel",
+          "hezbollah",
+          "houthi",
+          "iran",
+          "lebanon",
+          "syria",
+          "yemen",
+          "加沙",
+          "以色列",
+          "真主党",
+          "胡塞",
+          "伊朗",
+          "黎巴嫩",
+          "叙利亚",
+          "也门",
+          "غزة",
+          "إسرائيل",
+          "حزب الله",
+          "الحوثي",
+          "إيران",
+          "لبنان",
+          "سوريا",
+          "اليمن"
+        ],
+        "min_confidence": 0
+      },
+      "category": "conflict"
+    },
+    {
+      "id": "latam-organized-crime",
+      "name": "拉美组织犯罪",
+      "domain": "organized_crime",
+      "definition": {
+        "countries": [
+          "MX",
+          "CO",
+          "BR",
+          "HT",
+          "VE",
+          "EC",
+          "PE",
+          "GT",
+          "HN",
+          "SV",
+          "PA"
+        ],
+        "event_types": [
+          "market_activity",
+          "route",
+          "hub",
+          "money_flow",
+          "sanction",
+          "indictment",
+          "network_change",
+          "corruption_link",
+          "maritime_smuggling",
+          "other"
+        ],
+        "keywords": [
+          "cartel",
+          "mafia",
+          "gang",
+          "narcos",
+          "cocaine",
+          "fentanyl",
+          "smuggling",
+          "卡特尔",
+          "黑帮",
+          "贩毒",
+          "可卡因",
+          "芬太尼",
+          "走私",
+          "cártel",
+          "pandilla",
+          "cocaína",
+          "fentanilo",
+          "contrabando"
+        ],
+        "min_confidence": 0
+      },
+      "category": "crime"
+    },
+    {
+      "id": "red-sea-shipping",
+      "name": "红海航运",
+      "domain": "logistics",
+      "definition": {
+        "countries": [
+          "EG",
+          "YE",
+          "SA",
+          "SD",
+          "DJ",
+          "SO",
+          "IL",
+          "JO"
+        ],
+        "event_types": [
+          "port_anomaly",
+          "chokepoint_disruption",
+          "vessel_anomaly",
+          "flight_anomaly",
+          "trade_flow_shift",
+          "infrastructure_disruption",
+          "sanctioned_asset",
+          "supply_shortage",
+          "strike_action",
+          "other"
+        ],
+        "keywords": [
+          "red sea",
+          "suez",
+          "bab el-mandeb",
+          "houthi",
+          "shipping",
+          "port",
+          "红海",
+          "苏伊士",
+          "曼德海峡",
+          "胡塞",
+          "航运",
+          "港口",
+          "البحر الأحمر",
+          "السويس",
+          "باب المندب",
+          "الحوثي"
+        ],
+        "min_confidence": 0
+      },
+      "category": "logistics"
+    },
+    {
+      "id": "advanced-equipment",
+      "name": "先进装备进展",
+      "domain": "equipment",
+      "definition": {
+        "countries": [],
+        "event_types": [
+          "patent_filing",
+          "research_output",
+          "tender",
+          "contract_award",
+          "prototype",
+          "test",
+          "production",
+          "deployment",
+          "export_control",
+          "supplier_change",
+          "facility",
+          "other"
+        ],
+        "keywords": [
+          "missile",
+          "drone",
+          "fighter",
+          "tank",
+          "radar",
+          "semiconductor",
+          "hypersonic",
+          "导弹",
+          "无人机",
+          "战斗机",
+          "坦克",
+          "雷达",
+          "芯片",
+          "高超音速",
+          "ракета",
+          "беспилотник",
+          "истребитель",
+          "танк",
+          "радар"
+        ],
+        "min_confidence": 0
+      },
+      "category": "equipment"
+    },
+    {
+      "id": "global-crime",
+      "name": "全球犯罪",
+      "domain": "crime",
+      "definition": {
+        "countries": [],
+        "event_types": [
+          "assault",
+          "homicide",
+          "kidnapping",
+          "extortion",
+          "trafficking",
+          "seizure",
+          "arrest",
+          "corruption",
+          "fraud",
+          "robbery",
+          "cartel_clash",
+          "other"
+        ],
+        "keywords": [
+          "murder",
+          "kidnapping",
+          "drug bust",
+          "arrest",
+          "corruption",
+          "谋杀",
+          "绑架",
+          "缉毒",
+          "逮捕",
+          "腐败"
+        ],
+        "min_confidence": 0
+      },
+      "category": "crime"
+    },
+    {
+      "id": "global-conflict",
+      "name": "全球冲突（其他）",
+      "domain": "war",
+      "definition": {
+        "countries": [],
+        "event_types": [],
+        "keywords": [],
+        "min_confidence": 0
+      },
+      "category": "conflict"
+    },
+    {
+      "id": "global-logistics",
+      "name": "全球物流（其他）",
+      "domain": "logistics",
+      "definition": {
+        "countries": [],
+        "event_types": [],
+        "keywords": [],
+        "min_confidence": 0
+      },
+      "category": "logistics"
+    },
+    {
+      "id": "global-organized-crime",
+      "name": "全球组织犯罪（其他）",
+      "domain": "organized_crime",
+      "definition": {
+        "countries": [],
+        "event_types": [],
+        "keywords": [],
+        "min_confidence": 0
+      },
+      "category": "crime"
+    },
+    {
+      "id": "sudan-war",
+      "name": "苏丹内战",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "SD"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "sudan",
+          "sudanese",
+          "rsf",
+          "saf",
+          "darfur",
+          "khartoum",
+          "rapid support forces",
+          "sudanese armed forces",
+          "el fasher",
+          "苏丹",
+          "喀土穆",
+          "达尔富尔",
+          "快速支援部队",
+          "السودان",
+          "الدعم السريع"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "myanmar-civil-war",
+      "name": "缅甸内战",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "MM"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "myanmar",
+          "burma",
+          "junta",
+          "arakan army",
+          "rakhine",
+          "kachin",
+          "shan",
+          "mndaa",
+          "mandalay",
+          "naypyidaw",
+          "sagaing",
+          "缅甸",
+          "军政府",
+          "若开军",
+          "克钦",
+          "曼德勒",
+          "мьянма",
+          "хунта"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "drc-m23",
+      "name": "刚果（金）东部 · M23",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "CD",
+          "RW",
+          "BI",
+          "UG"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "m23",
+          "congo",
+          "goma",
+          "bukavu",
+          "kivu",
+          "kinshasa",
+          "rwanda",
+          "rwandan",
+          "ituri",
+          "bunia",
+          "adf",
+          "codeco",
+          "刚果",
+          "北基伍",
+          "南基伍",
+          "戈马",
+          "卢旺达",
+          "布隆迪",
+          "конго",
+          "руанда",
+          "м23"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "haiti-gangs",
+      "name": "海地帮派战争",
+      "domain": "crime",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "HT"
+        ],
+        "event_types": [
+          "assault",
+          "homicide",
+          "kidnapping",
+          "cartel_clash",
+          "other"
+        ],
+        "keywords": [
+          "haiti",
+          "haitian",
+          "port-au-prince",
+          "gang",
+          "viv ansanm",
+          "gang suppression force",
+          "artibonite",
+          "martissant",
+          "海地",
+          "太子港",
+          "帮派",
+          "haïti",
+          "gangs"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "sahel-jihadist",
+      "name": "萨赫勒圣战暴乱",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "ML",
+          "BF",
+          "NE",
+          "MR"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "sahel",
+          "mali",
+          "burkina faso",
+          "burkinabe",
+          "niger army",
+          "jnim",
+          "katiba",
+          "ouagadougou",
+          "bamako",
+          "niamey",
+          "sahara",
+          "萨赫勒",
+          "马里",
+          "布基纳法索",
+          "尼日尔",
+          "сахель",
+          "мали",
+          "буркина"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "iran-us-israel-war",
+      "name": "美伊以战争 · 霍尔木兹",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "IR",
+          "OM",
+          "AE"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "hormuz",
+          "strait of hormuz",
+          "tanker",
+          "irgc",
+          "iran",
+          "iranian",
+          "tehran",
+          "naval mine",
+          "us navy",
+          "oil tanker",
+          "escorted tanker",
+          "muscat",
+          "美伊",
+          "油轮",
+          "霍尔木兹",
+          "伊朗",
+          "ормузский",
+          "танкер",
+          "иран",
+          "هرمز",
+          "ناقلة",
+          "إيران"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "ethiopia-tigray",
+      "name": "埃塞俄比亚战争",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "ET",
+          "ER"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "ethiopia",
+          "ethiopian",
+          "tigray",
+          "tplf",
+          "pfdj",
+          "eritrea",
+          "asmara",
+          "addis",
+          "amhara",
+          "mekelle",
+          "埃塞俄比亚",
+          "提格雷",
+          "厄立特里亚",
+          "阿姆哈拉",
+          "эфиопия",
+          "тыграй"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "somalia-alshabaab",
+      "name": "索马里 · 青年党",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "SO"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "somalia",
+          "somali",
+          "al-shabaab",
+          "al shabaab",
+          "mogadishu",
+          "shabelle",
+          "au mission",
+          "banooda",
+          "puntland",
+          "索马里",
+          "青年党",
+          "摩加迪沙",
+          "الصومال",
+          "الشباب",
+          "مقديشو"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "afpakistan-border",
+      "name": "阿巴边境冲突",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "AF",
+          "PK"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "afghanistan",
+          "afghan",
+          "pakistan",
+          "pakistani",
+          "ttp",
+          "durand",
+          "torkham",
+          "khyber",
+          "kurram",
+          "阿富汗",
+          "巴基斯坦",
+          "边境",
+          "афганистан",
+          "пакистан"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "taiwan-strait",
+      "name": "台海对峙",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "TW",
+          "CN"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "taiwan",
+          "taiwanese",
+          "taipei",
+          "pla",
+          "adiz",
+          "kinmen",
+          "matsu",
+          "military exercise",
+          "incursion",
+          "strait",
+          "台海",
+          "台湾",
+          "解放军",
+          "军演",
+          "海峡",
+          "тайвань",
+          "китай"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "south-china-sea",
+      "name": "南海对峙",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "PH",
+          "CN",
+          "VN",
+          "MY",
+          "TW"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "south china sea",
+          "second thomas",
+          "sabina",
+          "scarborough",
+          "philippine",
+          "philippines",
+          "manila",
+          "vietnam",
+          "hanoi",
+          "coast guard",
+          "reef",
+          "mischief",
+          "南海",
+          "菲律宾",
+          "越南",
+          "海警",
+          "仁爱礁",
+          "黄岩岛",
+          "южно-китайское море",
+          "филиппины"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "venezuela-standoff",
+      "name": "委内瑞拉对峙",
+      "domain": "war",
+      "category": "conflict",
+      "definition": {
+        "countries": [
+          "VE",
+          "GY",
+          "TT"
+        ],
+        "event_types": [
+          "strike",
+          "armed_clash",
+          "territorial_change",
+          "ceasefire",
+          "mobilization",
+          "arms_transfer",
+          "equipment_loss",
+          "casualty",
+          "displacement",
+          "infrastructure_damage",
+          "mass_violence",
+          "coercion",
+          "other"
+        ],
+        "keywords": [
+          "venezuela",
+          "venezuelan",
+          "maduro",
+          "caracas",
+          "essequibo",
+          "guyana",
+          "trinidad",
+          "caribbean",
+          "drug boat",
+          "maritime strike",
+          "委内瑞拉",
+          "马杜罗",
+          "加拉加斯",
+          "加勒比",
+          "венесуэла",
+          "каракас"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "elections-dashboard",
+      "name": "大选季总览（2026-12 → 2027-11）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "election",
+          "electoral",
+          "presidential election",
+          "parliamentary election",
+          "ballot",
+          "referendum",
+          "primary",
+          "选举",
+          "大选",
+          "公投",
+          "初选",
+          "峰运",
+          "выборы",
+          "референдум",
+          "избирательный",
+          "élection",
+          "électoral",
+          "présidentielle",
+          "législatives",
+          "elecciones",
+          "referéndum",
+          "eleção",
+          "eleições",
+          "eleitoral",
+          "referendo",
+          "انتخابات",
+          "استفتاء",
+          "選挙",
+          "wahl",
+          "elezione",
+          "wybory",
+          "seçim",
+          "בחירות",
+          "선거"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "ecuador-elections",
+      "name": "厄瓜多尔 · 地方选举（2026-11-29）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "ecuador",
+          "ecuadorian",
+          "noboa",
+          "cne",
+          "quito",
+          "guayaquil",
+          "seccionales",
+          "prefecto",
+          "alcalde",
+          "cpccs",
+          "厄瓜多尔",
+          "基多",
+          "地方选举"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "nigeria-election",
+      "name": "尼日利亚 · 大选（2027-01-16 总统 / 02-06 州）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "nigeria",
+          "nigerian",
+          "inec",
+          "tinubu",
+          "atiku",
+          "obi",
+          "kwankwaso",
+          "abuja",
+          "lagos",
+          "apc",
+          "pdp",
+          "presidential primary",
+          "尼日利亚",
+          "大选",
+          "انتخابات نيجيريا"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "france-presidentielle",
+      "name": "法国 · 总统选举（2027-04-18 / 05-02）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "france",
+          "french",
+          "française",
+          "présidentielle",
+          "élection présidentielle",
+          "primaires",
+          "rassemblement national",
+          "renaissance",
+          "le pen",
+          "macron",
+          "法国",
+          "总统选举",
+          "爱丽舍宫"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "finland-parliament",
+      "name": "芬兰 · 议会选举（2027-04-18）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "finland",
+          "finnish",
+          "eduskunta",
+          "helsinki",
+          "kokoomus",
+          "parlamenttivaalit",
+          "vaalit",
+          "ehdokas",
+          "芬兰",
+          "议会选举"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "mexico-midterms",
+      "name": "墨西哥 · 中期选举（2027-06-06）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "mexico",
+          "mexican",
+          "sheinbaum",
+          "morena",
+          "diputados",
+          "congreso",
+          "elecciones intermedias",
+          "墨西哥",
+          "中期选举"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "guatemala-election",
+      "name": "危地马拉 · 大选（2027-06-27）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "guatemala",
+          "guatemalan",
+          "ciudad de guatemala",
+          "elecciones generales",
+          "危地马拉",
+          "大选"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "mongolia-president",
+      "name": "蒙古 · 总统选举（2027 年年中，日期未定）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "mongolia",
+          "mongolian",
+          "ulaanbaatar",
+          "khurelsukh",
+          "蒙古",
+          "总统选举"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "kenya-election",
+      "name": "肯尼亚 · 大选（2027-08-10）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "kenya",
+          "kenyan",
+          "iebc",
+          "nairobi",
+          "azimio",
+          "uda",
+          "ruto",
+          "odinga",
+          "肯尼亚",
+          "大选"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "angola-election",
+      "name": "安哥拉 · 议会选举（2027-08-24）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "angola",
+          "angolan",
+          "mpla",
+          "unita",
+          "luanda",
+          "安哥拉",
+          "议会选举"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "slovakia-election",
+      "name": "斯洛伐克 · 议会选举（2027-09-28）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "slovakia",
+          "slovak",
+          "bratislava",
+          "fico",
+          "smer",
+          "parlamentné voľby",
+          "斯洛伐克",
+          "议会选举"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "argentina-election",
+      "name": "阿根廷 · 大选（2027-10-24，PASO 08-01）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "argentina",
+          "argentine",
+          "milei",
+          "kirchner",
+          "peronist",
+          "paso",
+          "buenos aires",
+          "cámara de diputados",
+          "阿根廷",
+          "大选",
+          "初选"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "switzerland-election",
+      "name": "瑞士 · 联邦选举（2027-10-24）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "switzerland",
+          "swiss",
+          "bern",
+          "nationalrat",
+          "ständerat",
+          "wahlen",
+          "bundesversammlung",
+          "suisse",
+          "élections fédérales",
+          "瑞士",
+          "联邦选举"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "slovenia-election",
+      "name": "斯洛文尼亚 · 总统选举（2027 秋，日期未定）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "slovenia",
+          "slovenian",
+          "ljubljana",
+          "predsedniške",
+          "volitve",
+          "斯洛文尼亚",
+          "总统选举"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "poland-election",
+      "name": "波兰 · 议会选举（2027，最迟 11 月）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "poland",
+          "polish",
+          "warsaw",
+          "sejm",
+          "tusk",
+          "law and justice",
+          "civic platform",
+          "wybory",
+          "parlamentarne",
+          "波兰",
+          "议会选举"
+        ],
+        "min_confidence": 0
+      }
+    },
+    {
+      "id": "india-elections",
+      "name": "印度 · 邦议会与间接选举（2027，日期滚动公布）",
+      "domain": "elections",
+      "category": "election",
+      "definition": {
+        "event_types": [
+          "campaign",
+          "poll",
+          "registration",
+          "vote",
+          "result",
+          "election_violence",
+          "fraud_claim",
+          "other"
+        ],
+        "keywords": [
+          "india",
+          "indian",
+          "bjp",
+          "modi",
+          "assembly elections",
+          "election commission",
+          "印度",
+          "邦议会",
+          "选举"
+        ],
+        "min_confidence": 0
+      }
+    }
+  ]
+}

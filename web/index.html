@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html data-section="index" data-story="" data-suite="event" data-theme="light" lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>经纬 · 事件追踪工作台</title>
+<script src="/suite.js?v=46cf85c557d2"></script><link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/styles.css?v=b3b203a55b2c" rel="stylesheet"/>
+<link href="/suite.css?v=56c7e1ea9f84" rel="stylesheet"/></head>
+<body>
+<header class="suite-header">
+<a class="jw-skip" href="#jw-main">跳到主要内容</a>
+<div class="jw-mast jw-width">
+<a aria-label="经纬 · 事件追踪首页" class="jw-home" href="/"><svg aria-hidden="true" class="jw-icon jw-seal" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><rect fill="currentColor" height="24" rx="2" stroke="none" width="24"></rect><g stroke="white" stroke-width="1.15"><circle cx="12" cy="12" r="8.35"></circle><ellipse cx="12" cy="12" rx="3.6" ry="8.35"></ellipse><path d="M3.7 12h16.6M5.35 7.35Q12 10.2 18.65 7.35M5.35 16.65Q12 13.8 18.65 16.65"></path></g></svg><strong>经纬</strong></a>
+<nav aria-label="新闻平台" class="suite-sites jw-wide"><a data-port="8765" data-public="https://news.example.com/" href="https://news.example.com/">新闻脉冲</a><a aria-current="page" data-port="8770" data-public="https://event.example.com/" href="https://event.example.com/">事件追踪</a><a data-port="8776" data-public="https://acg.example.com/" href="https://acg.example.com/">次元脉冲</a><a data-port="8779" data-public="https://oss.example.com/" href="https://oss.example.com/">开源安全</a><a data-port="8792" data-public="https://books.example.com/" href="https://books.example.com/">书影</a><a data-port="8793" data-public="https://trpg.example.com/" href="https://trpg.example.com/">跑团资料</a></nav>
+<details class="jw-drop jw-picker"><summary>事件追踪<svg aria-hidden="true" class="jw-icon jw-down" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><nav aria-label="切换新闻平台" class="suite-sites jw-pop"><a data-port="8765" data-public="https://news.example.com/" href="https://news.example.com/">新闻脉冲</a><a aria-current="page" data-port="8770" data-public="https://event.example.com/" href="https://event.example.com/">事件追踪</a><a data-port="8776" data-public="https://acg.example.com/" href="https://acg.example.com/">次元脉冲</a><a data-port="8779" data-public="https://oss.example.com/" href="https://oss.example.com/">开源安全</a><a data-port="8792" data-public="https://books.example.com/" href="https://books.example.com/">书影</a><a data-port="8793" data-public="https://trpg.example.com/" href="https://trpg.example.com/">跑团资料</a></nav></details>
+<div class="jw-tools">
+<span id="jw-date"></span>
+<button aria-controls="jw-health" aria-expanded="false" aria-haspopup="dialog" aria-label="信源体检" class="jw-button jw-health" id="jw-health-open" type="button"><svg aria-hidden="true" class="jw-icon jw-activity" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"></path></svg><span>信源体检</span></button>
+<button aria-label="切换到深色" aria-pressed="false" class="jw-button" id="jw-theme" type="button"><svg aria-hidden="true" class="jw-icon jw-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20.4 14.4A9 9 0 0 1 9.6 3.6a9 9 0 1 0 10.8 10.8Z"></path></svg><svg aria-hidden="true" class="jw-icon jw-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"></path></svg><span>深色</span></button>
+<details class="jw-drop" hidden="" id="jw-apps"><summary aria-label="其他应用" title="其他应用"><svg aria-hidden="true" class="jw-icon jw-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 5h5v5H4zm11 0h5v5h-5zM4 15h5v5H4zm11 0h5v5h-5z"></path></svg></summary><div class="jw-pop"></div></details>
+</div>
+</div>
+<div class="jw-rule"><div class="jw-bar jw-width">
+<nav aria-label="站内导航" class="suite-nav"><div class="segmented" id="viewTabs">
+<button class="active" data-view="digest">专题汇总</button>
+<button data-view="timeline">时间线</button>
+<button data-view="map">事件地图</button>
+</div></nav>
+<div class="jw-actions"><div class="search-wrap jw-search"><svg aria-hidden="true" class="jw-icon jw-i-search" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+<input aria-label="搜索事件、地点或组织" autocomplete="off" id="search" placeholder="搜索事件、地点或组织" type="search"/>
+</div><button aria-controls="jw-filters" aria-expanded="false" aria-haspopup="dialog" class="jw-button" id="jw-filter-open" type="button"><svg aria-hidden="true" class="jw-icon jw-filter" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M3 6h3m4 0h11M3 12h11m4 0h3M3 18h5m4 0h9"></path><circle cx="8" cy="6" r="2"></circle><circle cx="16" cy="12" r="2"></circle><circle cx="10" cy="18" r="2"></circle></svg>筛选</button><button class="btn jw-button jw-translate" id="autoTranslateToggle" type="button">自动翻译</button><button aria-label="立即同步全部数据源" class="btn primary jw-button jw-refresh" id="refreshBtn" title="立即同步全部数据源">同步</button></div>
+</div></div>
+<div class="jw-hooks" hidden=""><button class="btn filter-toggle" id="filterToggle" type="button">筛选</button></div></header><div id="jw-main" tabindex="-1"></div>
+<main class="layout jw-grid jw-width">
+<aside class="sidebar jw-filters"><section class="panel jw-domains"><div class="panel-head"><h2 class="jw-ltitle">领域</h2></div><nav aria-label="领域" class="domain-tabs" id="domainTabs"></nav></section>
+<button class="btn filter-close" hidden="" id="filterClose" type="button">完成筛选</button>
+<section class="panel">
+<div class="panel-head"><h2 class="jw-ltitle">追踪专题</h2><span class="hint" hidden="" id="wbHint">watchboards</span></div>
+<div class="wb-cats" id="wbCats"></div>
+<div class="watchboards" id="watchboards"></div>
+</section>
+<section class="panel">
+<div class="panel-head"><h2 class="jw-ltitle">筛选</h2><button class="link" id="resetFilters">重置</button></div>
+<label class="field"><span>时间窗口</span>
+<select id="hours">
+<option value="24">24 小时</option>
+<option value="72">3 天</option>
+<option selected="" value="168">7 天</option>
+<option value="720">30 天</option>
+<option value="2160">90 天</option>
+</select>
+</label>
+<label class="field"><span>国家 / 地区</span><select id="country"><option value="all">全部</option></select></label>
+<label class="field"><span>事件类型</span><select id="eventType"><option value="all">全部</option></select></label>
+<label class="field"><span>证据等级</span>
+<select id="confidence">
+<option value="0">全部</option>
+<option value="0.55">中等以上</option>
+<option value="0.7">强证据</option>
+</select>
+</label>
+<label class="field"><span>来源结构</span>
+<select id="sourceType">
+<option value="all">全部</option>
+<option value="media">有媒体/官方确认</option>
+<option value="social">含社交媒体信号</option>
+</select>
+</label>
+<label class="check-line" title="搜索时隐藏原始信号，只返回结构化事件">
+<input id="eventsOnly" type="checkbox"/> 搜索只显示结构化事件
+      </label>
+<button class="btn wide" id="saveWatchboard">把当前筛选保存为专题</button>
+</section>
+<section class="panel">
+<div class="panel-head"><h2 class="jw-ltitle">数据源健康度</h2><span class="hint" id="sourceSummary">—</span></div>
+<div class="source-health" id="sourceHealth"></div>
+</section>
+<section class="panel note">
+<p><strong>读法</strong>：证据等级衡量的是“独立信源结构”，不是事实核查结论。社交媒体单独出现时只算“社交信号”，不计入独立确认。</p>
+</section>
+</aside>
+<section class="content jw-feed"><div class="jw-heading"><h1>事件追踪</h1><div class="viewbar">
+
+<div class="meta-line" id="resultMeta">加载中…</div>
+</div></div>
+
+
+
+<div class="digest" id="digest">
+<div class="digest-loading">正在汇总…</div>
+</div>
+<div class="timeline hidden" id="timeline"></div>
+<div class="map-wrap hidden" id="mapWrap">
+<canvas id="map"></canvas>
+<div class="map-tools" id="mapTools"></div>
+<div class="map-tip hidden" id="mapTip"></div>
+<div class="map-legend" id="mapLegend"></div>
+<div class="map-attr" id="mapAttr"></div>
+<details class="map-sources" id="mapSources"></details>
+</div>
+<div class="empty hidden" id="empty">
+<h3>没有匹配的事件</h3>
+<p>试试放宽时间范围、切换领域，或点右上角「同步」抓取最新数据。</p>
+<button class="btn hidden" id="clearSearch">清空搜索</button>
+</div>
+<button class="btn wide hidden" id="loadMore">加载更多</button>
+</section>
+
+<div class="jw-event-side jw-side"><h2 class="jw-rtitle">事件概览</h2><div class="stats" id="stats"></div><aside class="detail" id="detail">
+<div class="detail-empty"><h3>事件详情</h3><p>点选一条事件，查看证据链、实体和原文。</p></div>
+</aside><details class="about-box" id="about">
+<summary>关于本页</summary>
+<div class="about-body">
+<p>「经纬 · 事件追踪」把公开新闻与社交媒体信号按领域（战争、犯罪、组织犯罪、物流、先进设备等）、国家/地区、事件类型与证据等级聚合为结构化事件，提供汇总、时间线、地图三种视图，并可把当前筛选保存为追踪专题。</p>
+<p>证据等级衡量的是“独立信源结构”，不是事实核查结论；社交媒体单独出现只算社交信号。自动翻译默认开启，翻译请求经本站转到新闻脉冲本机中枢，最终只由本机 Ollama（qwen3:14b）完成，不调用外网翻译接口；机器译文与事件归类请以原始来源为准。</p>
+</div>
+</details></div></main>
+<div class="filter-backdrop hidden" id="filterBackdrop"></div>
+<div class="toast" id="toast"></div>
+<script src="/share-card.js?v=4d21b4a81bd1"></script>
+<script src="/app.js?v=4a2f0c08d053"></script>
+<dialog aria-labelledby="jw-health-title" class="jw-dialog" data-changes='{"supply-chain-dive":"新增","container-news":"新增","trucking-dive":"新增","marine-insight":"新增","satellitetoday":"新增","uk-sfo":"新增","nca":"修复","doj":"修复","nz-police":"新增","reddit-ukraine":"暂停","mil-press":"降频","tg-bellingcat":"降频","benarnews":"降频","trendforce":"降频","globaltimes":"降频","mizzima":"降频","venezuela-eluniversal":"降频"}' id="jw-health">
+<div class="jw-dhead"><h2 id="jw-health-title">事件追踪 · 信源体检</h2>
+<button class="jw-button" id="jw-reload" type="button"><svg aria-hidden="true" class="jw-icon jw-i-refresh" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20 10A8 8 0 1 0 19 16M20 4v6h-6"></path></svg>重读</button>
+<button aria-label="关闭信源体检" class="jw-button jw-close" type="button"><svg aria-hidden="true" class="jw-icon jw-i-close" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"></path></svg></button></div>
+<div class="jw-dtop">
+<p id="jw-summary" role="status"></p>
+<div class="jw-refine"><input aria-label="搜索信源、地区或语言" id="jw-find" placeholder="搜索信源、地区或语言" type="search"/>
+<select aria-label="按状态筛选" id="jw-select"><option value="">全部信源</option><option value="alert">采集异常</option><option value="added">本次新增</option><option value="other">其他调整</option><option value="off">已停用</option><option value="wait">待采集或进行中</option></select></div>
+<div class="jw-legend"><span aria-live="polite" id="jw-count"></span><span>变更标记截至 2026 年 12 月 20 日</span></div>
+</div>
+<ul aria-label="信源状态列表" id="jw-results" tabindex="0"></ul>
+<div class="jw-dfoot">状态来自最近一次采集，正常不代表有新内容。时间为北京时间。事件关联与采集成功分开统计。</div>
+</dialog><dialog aria-labelledby="jw-filter-title" class="jw-dialog" id="jw-filters">
+<div class="jw-dhead"><h2 id="jw-filter-title">筛选</h2><button aria-label="关闭筛选" class="jw-button jw-close" type="button"><svg aria-hidden="true" class="jw-icon jw-i-close" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"></path></svg></button></div>
+<div class="jw-filter-body"></div>
+<div class="jw-dfoot"><button class="jw-button jw-filter-done" type="button">查看结果</button></div>
+</dialog></body>
+</html>
+

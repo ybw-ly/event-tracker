@@ -1,0 +1,371 @@
+{
+  "version": 2,
+  "settings": {
+    "user_agent": "EventTracker/0.1 (+local research; contact: local)",
+    "timeout_seconds": 25,
+    "max_items_per_source": 40,
+    "retention_days": 180,
+    "scheduler_tick_seconds": 30
+  },
+  "sources": [
+    {
+      "id": "gdelt-events",
+      "name": "GDELT 2.0 事件流",
+      "domain": "war",
+      "kind": "gdelt",
+      "url": "http://data.gdeltproject.org/gdeltv2/lastupdate.txt",
+      "homepage": "https://www.gdeltproject.org/",
+      "license": "open",
+      "attribution": "The GDELT Project",
+      "tier": "dataset",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 15,
+      "config": {
+        "max_events": 600,
+        "include_roots": [
+          "18",
+          "19",
+          "20"
+        ],
+        "include_quad4": true,
+        "min_mentions": 4,
+        "focus_countries": [
+          "UA",
+          "RU",
+          "IL",
+          "PS",
+          "LB",
+          "IR",
+          "SY",
+          "YE",
+          "IQ",
+          "JO",
+          "AF",
+          "PK",
+          "MM",
+          "SD",
+          "SS",
+          "CD",
+          "SO",
+          "ML",
+          "BF",
+          "NE",
+          "NG",
+          "MX",
+          "CO",
+          "HT",
+          "VE",
+          "LY",
+          "ET",
+          "TD",
+          "CM",
+          "MZ",
+          "PH",
+          "TH",
+          "IN",
+          "CN",
+          "TW",
+          "KP",
+          "KR",
+          "GE",
+          "AM",
+          "AZ",
+          "RW",
+          "BI",
+          "OM",
+          "GY",
+          "TT"
+        ]
+      }
+    },
+    {
+      "id": "portwatch-chokepoints",
+      "name": "IMF PortWatch 咽喉要道",
+      "domain": "logistics",
+      "kind": "portwatch",
+      "url": "https://services9.arcgis.com/weJ1QsnbMYJlCHdG/arcgis/rest/services/Daily_Chokepoints_Data/FeatureServer/0/query",
+      "homepage": "https://portwatch.imf.org/",
+      "license": "open",
+      "attribution": "IMF PortWatch (AIS-based estimates)",
+      "tier": "dataset",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 720,
+      "config": {
+        "days": 90,
+        "window": 7,
+        "baseline": 28,
+        "threshold_pct": 25,
+        "min_baseline": 10,
+        "min_baseline_capacity": 10000
+      }
+    },
+    {
+      "id": "ukpolice-crime",
+      "name": "UK Police 犯罪数据",
+      "domain": "crime",
+      "kind": "ukpolice",
+      "url": "https://data.police.uk/api/crimes-street/all-crime",
+      "homepage": "https://data.police.uk/",
+      "license": "ogl",
+      "attribution": "UK Police Data (Open Government Licence)",
+      "tier": "dataset",
+      "country": "GB",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 1440,
+      "config": {
+        "cities": [
+          {
+            "name": "London",
+            "lat": 51.5074,
+            "lon": -0.1278
+          },
+          {
+            "name": "Manchester",
+            "lat": 53.4808,
+            "lon": -2.2426
+          },
+          {
+            "name": "Birmingham",
+            "lat": 52.4862,
+            "lon": -1.8904
+          },
+          {
+            "name": "Cardiff",
+            "lat": 51.4816,
+            "lon": -3.1791
+          }
+        ],
+        "months_back": [
+          1,
+          2,
+          3
+        ],
+        "max_per_city": 18,
+        "categories": [
+          "violent-crime",
+          "robbery",
+          "burglary",
+          "drugs",
+          "possession-of-weapons",
+          "vehicle-crime",
+          "shoplifting"
+        ]
+      }
+    },
+    {
+      "id": "tg-rybar",
+      "name": "Telegram · Rybar",
+      "domain": "war",
+      "kind": "telegram",
+      "url": "https://t.me/s/rybar",
+      "homepage": "https://t.me/rybar",
+      "license": "social-public",
+      "attribution": "Telegram @rybar",
+      "tier": "social",
+      "country": "RU",
+      "language": "ru",
+      "enabled": true,
+      "refresh_minutes": 30,
+      "config": {
+        "max_items": 30,
+        "min_chars": 60
+      }
+    },
+    {
+      "id": "tg-intelslava",
+      "name": "Telegram · Intel Slava",
+      "domain": "war",
+      "kind": "telegram",
+      "url": "https://t.me/s/intelslava",
+      "homepage": "https://t.me/intelslava",
+      "license": "social-public",
+      "attribution": "Telegram @intelslava",
+      "tier": "social",
+      "country": "RU",
+      "language": "ru",
+      "enabled": true,
+      "refresh_minutes": 30,
+      "config": {
+        "max_items": 30,
+        "min_chars": 60
+      }
+    },
+    {
+      "id": "tg-nexta",
+      "name": "Telegram · NEXTA Live",
+      "domain": "war",
+      "kind": "telegram",
+      "url": "https://t.me/s/nexta_live",
+      "homepage": "https://t.me/nexta_live",
+      "license": "social-public",
+      "attribution": "Telegram @nexta_live",
+      "tier": "social",
+      "country": "BY",
+      "language": "ru",
+      "enabled": true,
+      "refresh_minutes": 30,
+      "config": {
+        "max_items": 30,
+        "min_chars": 60
+      }
+    },
+    {
+      "id": "tg-bellingcat",
+      "name": "Telegram · Bellingcat",
+      "domain": "general",
+      "kind": "telegram",
+      "url": "https://t.me/s/bellingcat",
+      "homepage": "https://t.me/bellingcat",
+      "license": "social-public",
+      "attribution": "Telegram @bellingcat",
+      "tier": "social",
+      "country": "NL",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 1440,
+      "config": {
+        "max_items": 20,
+        "min_chars": 60
+      }
+    },
+    {
+      "id": "mastodon-ukraine",
+      "name": "Mastodon · #ukraine",
+      "domain": "war",
+      "kind": "mastodon",
+      "url": "https://mastodon.social/api/v1/timelines/tag/ukraine",
+      "homepage": "https://mastodon.social/tags/ukraine",
+      "license": "social-public",
+      "attribution": "Mastodon #ukraine",
+      "tier": "social",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 30,
+      "config": {
+        "max_items": 40,
+        "min_chars": 40
+      }
+    },
+    {
+      "id": "mastodon-osint",
+      "name": "Mastodon · #osint",
+      "domain": "general",
+      "kind": "mastodon",
+      "url": "https://mastodon.social/api/v1/timelines/tag/osint",
+      "homepage": "https://mastodon.social/tags/osint",
+      "license": "social-public",
+      "attribution": "Mastodon #osint",
+      "tier": "social",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 60,
+      "config": {
+        "max_items": 40,
+        "min_chars": 40
+      }
+    },
+    {
+      "id": "mastodon-sanctions",
+      "name": "Mastodon · #sanctions",
+      "domain": "organized_crime",
+      "kind": "mastodon",
+      "url": "https://mastodon.social/api/v1/timelines/tag/sanctions",
+      "homepage": "https://mastodon.social/tags/sanctions",
+      "license": "social-public",
+      "attribution": "Mastodon #sanctions",
+      "tier": "social",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 60,
+      "config": {
+        "max_items": 40,
+        "min_chars": 40
+      }
+    },
+    {
+      "id": "mastodon-logistics",
+      "name": "Mastodon · #logistics",
+      "domain": "logistics",
+      "kind": "mastodon",
+      "url": "https://mastodon.social/api/v1/timelines/tag/logistics",
+      "homepage": "https://mastodon.social/tags/logistics",
+      "license": "social-public",
+      "attribution": "Mastodon #logistics",
+      "tier": "social",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 60,
+      "config": {
+        "max_items": 40,
+        "min_chars": 40
+      }
+    },
+    {
+      "id": "mastodon-redsea",
+      "name": "Mastodon · #redsea",
+      "domain": "logistics",
+      "kind": "mastodon",
+      "url": "https://mastodon.social/api/v1/timelines/tag/redsea",
+      "homepage": "https://mastodon.social/tags/redsea",
+      "license": "social-public",
+      "attribution": "Mastodon #redsea",
+      "tier": "social",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 60,
+      "config": {
+        "max_items": 40,
+        "min_chars": 40
+      }
+    },
+    {
+      "id": "x-polymarket",
+      "name": "X · Polymarket",
+      "domain": "general",
+      "kind": "fxtwitter",
+      "url": "https://api.fxtwitter.com/2/profile/Polymarket/statuses?count=40",
+      "homepage": "https://x.com/Polymarket",
+      "license": "social-public",
+      "attribution": "Polymarket (@Polymarket) via FxTwitter",
+      "tier": "social",
+      "country": "US",
+      "language": "en",
+      "enabled": true,
+      "refresh_minutes": 15,
+      "config": {
+        "handle": "Polymarket",
+        "count": 40,
+        "include_replies": false,
+        "include_retweets": false
+      }
+    }
+  ],
+  "extra_feeds": [
+    {
+      "id": "reddit-ukraine",
+      "name": "Reddit · r/UkrainianConflict",
+      "publisher": "Reddit r/UkrainianConflict",
+      "url": "https://www.reddit.com/r/UkrainianConflict/.rss",
+      "homepage": "https://www.reddit.com/r/UkrainianConflict/",
+      "country": "US",
+      "language": "en",
+      "ownership": "social",
+      "kind": "direct",
+      "domain_hint": "war",
+      "tier": "social",
+      "refresh_minutes": 60,
+      "max_items": 25,
+      "enabled": false
+    }
+  ]
+}

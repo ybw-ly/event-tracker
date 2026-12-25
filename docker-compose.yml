@@ -1,0 +1,14 @@
+services:
+  event-tracker:
+    build: .
+    container_name: event-tracker
+    ports:
+      - "127.0.0.1:8770:8770"
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config:ro
+    environment:
+      HOST: 0.0.0.0
+      PORT: 8770
+      # EVENT_NO_FETCH: "1"   # uncomment for a read-only UI
+    restart: unless-stopped

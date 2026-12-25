@@ -1,0 +1,2108 @@
+{
+  "version": 1,
+  "note": "Additional keywords for languages that were underrepresented in domains.json. Merged at runtime by server/taxonomy.py. Kept separate so the core taxonomy stays readable.",
+  "languages": {
+    "de": {
+      "domain": {
+        "war": [
+          "krieg",
+          "konflikt",
+          "militär",
+          "armee",
+          "truppen",
+          "streitkräfte",
+          "angriff",
+          "luftangriff",
+          "rakete",
+          "drohne",
+          "beschuss",
+          "bombardierung",
+          "waffenstillstand",
+          "front",
+          "offensive",
+          "soldaten",
+          "verletzte",
+          "getötete",
+          "gefecht"
+        ],
+        "crime": [
+          "polizei",
+          "kriminalität",
+          "verbrechen",
+          "mord",
+          "totschlag",
+          "festnahme",
+          "verhaftung",
+          "gericht",
+          "staatsanwaltschaft",
+          "ermittlung",
+          "verdächtiger",
+          "droge",
+          "raub",
+          "überfall",
+          "betrug",
+          "korruption",
+          "entführung",
+          "gefängnis",
+          "urteil"
+        ],
+        "organized_crime": [
+          "organisierte kriminalität",
+          "kartell",
+          "mafia",
+          "bande",
+          "schmuggel",
+          "menschenhandel",
+          "drogenhandel",
+          "geldwäsche",
+          "kokain",
+          "heroin",
+          "fentanyl",
+          "waffenhandel",
+          "sanktionen",
+          "korruption",
+          "kriminelles netzwerk"
+        ],
+        "logistics": [
+          "hafen",
+          "schiff",
+          "frachter",
+          "container",
+          "ladung",
+          "lieferkette",
+          "handel",
+          "fracht",
+          "seehandel",
+          "kanal",
+          "suez",
+          "panama",
+          "rotes meer",
+          "engpass",
+          "stau",
+          "pipeline",
+          "bahn",
+          "lkw",
+          "lager",
+          "treibstoff",
+          "raffinerie",
+          "schließung"
+        ],
+        "equipment": [
+          "rakete",
+          "drohne",
+          "kampfjet",
+          "panzer",
+          "radar",
+          "waffe",
+          "rüstung",
+          "verteidigungsauftrag",
+          "beschaffung",
+          "ausschreibung",
+          "produktion",
+          "prototyp",
+          "test",
+          "patent",
+          "halbleiter",
+          "chip",
+          "exportkontrolle",
+          "werft",
+          "fabrik",
+          "lieferant"
+        ]
+      },
+      "types": {
+        "strike": [
+          "luftangriff",
+          "luftschlag",
+          "raketenangriff",
+          "drohnenangriff",
+          "beschuss",
+          "bombardierung"
+        ],
+        "armed_clash": [
+          "gefecht",
+          "schusswechsel",
+          "zusammenstoß",
+          "kampfhandlungen",
+          "offensive"
+        ],
+        "casualty": [
+          "getötet",
+          "verletzt",
+          "tote",
+          "opfer",
+          "verwundet"
+        ],
+        "ceasefire": [
+          "waffenstillstand",
+          "friedensgespräche",
+          "feuerpause"
+        ],
+        "mobilization": [
+          "mobilmachung",
+          "einberufung",
+          "truppenverlegung"
+        ],
+        "arms_transfer": [
+          "waffenlieferung",
+          "rüstungslieferung",
+          "militärhilfe"
+        ],
+        "displacement": [
+          "flüchtlinge",
+          "vertriebene",
+          "evakuierung"
+        ],
+        "infrastructure_damage": [
+          "infrastruktur beschädigt",
+          "kraftwerk",
+          "brücke",
+          "stromausfall"
+        ],
+        "assault": [
+          "messerstecherei",
+          "schlägerei",
+          "körperverletzung"
+        ],
+        "homicide": [
+          "mord",
+          "totschlag",
+          "leiche"
+        ],
+        "kidnapping": [
+          "entführung",
+          "geisel"
+        ],
+        "arrest": [
+          "festnahme",
+          "verhaftung",
+          "verhaftet"
+        ],
+        "corruption": [
+          "bestechung",
+          "schmiergeld"
+        ],
+        "fraud": [
+          "betrug",
+          "untreue"
+        ],
+        "robbery": [
+          "raub",
+          "überfall",
+          "einbruch"
+        ],
+        "market_activity": [
+          "drogenmarkt",
+          "waffenmarkt",
+          "schwarzmarkt"
+        ],
+        "route": [
+          "schmuggelroute",
+          "transportroute",
+          "lieferweg"
+        ],
+        "money_flow": [
+          "geldwäsche",
+          "finanzströme"
+        ],
+        "sanction": [
+          "sanktionen",
+          "eingefroren",
+          "vermögenswerte"
+        ],
+        "indictment": [
+          "anklage",
+          "angeklagt"
+        ],
+        "network_change": [
+          "bande",
+          "kartell",
+          "kriminelles netzwerk"
+        ],
+        "maritime_smuggling": [
+          "schmuggel auf see",
+          "container",
+          "hafen"
+        ],
+        "port_anomaly": [
+          "hafenstau",
+          "hafen geschlossen",
+          "terminal"
+        ],
+        "chokepoint_disruption": [
+          "suez",
+          "panama",
+          "rotes meer",
+          "hormus",
+          "engpass"
+        ],
+        "vessel_anomaly": [
+          "frachter",
+          "tanker",
+          "containerschiff"
+        ],
+        "trade_flow_shift": [
+          "handelsstrom",
+          "export",
+          "import",
+          "umleitung"
+        ],
+        "infrastructure_disruption": [
+          "pipeline",
+          "bahn",
+          "straße",
+          "brücke",
+          "kanal"
+        ],
+        "supply_shortage": [
+          "lieferengpass",
+          "mangel",
+          "knappheit"
+        ],
+        "strike_action": [
+          "streik",
+          "hafenarbeiter"
+        ],
+        "patent_filing": [
+          "patent",
+          "patentanmeldung"
+        ],
+        "contract_award": [
+          "auftrag",
+          "vertrag",
+          "beschaffung"
+        ],
+        "tender": [
+          "ausschreibung",
+          "vergabe"
+        ],
+        "prototype": [
+          "prototyp",
+          "demonstrator"
+        ],
+        "test": [
+          "erprobung",
+          "flugtest",
+          "raketentest"
+        ],
+        "production": [
+          "serienfertigung",
+          "fertigung"
+        ],
+        "deployment": [
+          "stationierung",
+          "eingeführt"
+        ],
+        "export_control": [
+          "exportkontrolle",
+          "ausfuhrbeschränkung"
+        ],
+        "facility": [
+          "fabrik",
+          "werk",
+          "werft",
+          "standort"
+        ]
+      }
+    },
+    "it": {
+      "domain": {
+        "war": [
+          "guerra",
+          "conflitto",
+          "militare",
+          "esercito",
+          "truppe",
+          "forze armate",
+          "attacco",
+          "raid aereo",
+          "missile",
+          "drone",
+          "bombardamento",
+          "cessate il fuoco",
+          "fronte",
+          "offensiva",
+          "soldati",
+          "feriti",
+          "uccisi",
+          "scontro"
+        ],
+        "crime": [
+          "polizia",
+          "criminalità",
+          "crimine",
+          "omicidio",
+          "arresto",
+          "tribunale",
+          "procura",
+          "indagine",
+          "sospettato",
+          "droga",
+          "rapina",
+          "frode",
+          "corruzione",
+          "sequestro",
+          "prigione",
+          "condanna"
+        ],
+        "organized_crime": [
+          "criminalità organizzata",
+          "cartello",
+          "mafia",
+          "banda",
+          "contrabbando",
+          "tratta",
+          "narcotraffico",
+          "riciclaggio",
+          "cocaina",
+          "eroina",
+          "fentanyl",
+          "armi",
+          "sanzioni",
+          "corruzione",
+          "rete criminale"
+        ],
+        "logistics": [
+          "porto",
+          "nave",
+          "mercantile",
+          "container",
+          "carico",
+          "catena di approvvigionamento",
+          "commercio",
+          "nolo",
+          "canale",
+          "suez",
+          "panama",
+          "mar rosso",
+          "collo di bottiglia",
+          "congestione",
+          "pipeline",
+          "ferrovia",
+          "camion",
+          "magazzino",
+          "carburante",
+          "raffineria",
+          "chiusura"
+        ],
+        "equipment": [
+          "missile",
+          "drone",
+          "caccia",
+          "carro armato",
+          "radar",
+          "arma",
+          "difesa",
+          "contratto",
+          "appalto",
+          "produzione",
+          "prototipo",
+          "test",
+          "brevetto",
+          "semiconduttore",
+          "chip",
+          "controllo export",
+          "cantiere",
+          "fabbrica",
+          "fornitore"
+        ]
+      },
+      "types": {
+        "strike": [
+          "attacco aereo",
+          "raid aereo",
+          "attacco missilistico",
+          "attacco con droni",
+          "bombardamento",
+          "colpi"
+        ],
+        "armed_clash": [
+          "scontro",
+          "sparatoria",
+          "combattimenti",
+          "offensiva"
+        ],
+        "casualty": [
+          "uccisi",
+          "feriti",
+          "vittime",
+          "morti"
+        ],
+        "ceasefire": [
+          "cessate il fuoco",
+          "tregua",
+          "negoziati"
+        ],
+        "mobilization": [
+          "mobilitazione",
+          "richiamo",
+          "dispiegamento"
+        ],
+        "arms_transfer": [
+          "fornitura di armi",
+          "aiuti militari"
+        ],
+        "displacement": [
+          "rifugiati",
+          "sfollati",
+          "evacuazione"
+        ],
+        "infrastructure_damage": [
+          "infrastruttura danneggiata",
+          "centrale",
+          "ponte",
+          "blackout"
+        ],
+        "assault": [
+          "aggressione",
+          "accoltellamento",
+          "rissa"
+        ],
+        "homicide": [
+          "omicidio",
+          "ucciso",
+          "cadavere"
+        ],
+        "kidnapping": [
+          "sequestro di persona",
+          "ostaggio"
+        ],
+        "arrest": [
+          "fermo",
+          "arrestato"
+        ],
+        "corruption": [
+          "corruzione",
+          "tangente"
+        ],
+        "fraud": [
+          "frode",
+          "riciclaggio"
+        ],
+        "robbery": [
+          "rapina",
+          "furto",
+          "irruzione"
+        ],
+        "market_activity": [
+          "mercato della droga",
+          "mercato nero"
+        ],
+        "route": [
+          "rotta del contrabbando",
+          "traffico"
+        ],
+        "money_flow": [
+          "riciclaggio",
+          "flussi finanziari"
+        ],
+        "sanction": [
+          "sanzioni",
+          "beni congelati"
+        ],
+        "indictment": [
+          "accusa",
+          "incriminato"
+        ],
+        "network_change": [
+          "banda",
+          "cartello",
+          "rete criminale"
+        ],
+        "maritime_smuggling": [
+          "contrabbando marittimo",
+          "container",
+          "porto"
+        ],
+        "port_anomaly": [
+          "congestione portuale",
+          "terminal"
+        ],
+        "chokepoint_disruption": [
+          "suez",
+          "panama",
+          "mar rosso",
+          "hormuz",
+          "stretto"
+        ],
+        "vessel_anomaly": [
+          "mercantile",
+          "petroliera",
+          "portacontainer"
+        ],
+        "trade_flow_shift": [
+          "flusso commerciale",
+          "export",
+          "import",
+          "dirottamento"
+        ],
+        "infrastructure_disruption": [
+          "pipeline",
+          "ferrovia",
+          "strada",
+          "ponte",
+          "canale"
+        ],
+        "supply_shortage": [
+          "carenza",
+          "penuria",
+          "scorte"
+        ],
+        "strike_action": [
+          "sciopero",
+          "lavoratori portuali"
+        ],
+        "patent_filing": [
+          "brevetto",
+          "domanda di brevetto"
+        ],
+        "contract_award": [
+          "contratto",
+          "aggiudicazione",
+          "acquisizione"
+        ],
+        "tender": [
+          "gara",
+          "appalto",
+          "bando"
+        ],
+        "prototype": [
+          "prototipo",
+          "dimostratore"
+        ],
+        "test": [
+          "prova",
+          "volo di prova"
+        ],
+        "production": [
+          "produzione",
+          "serie"
+        ],
+        "deployment": [
+          "schieramento",
+          "entrata in servizio"
+        ],
+        "export_control": [
+          "controllo delle esportazioni"
+        ],
+        "facility": [
+          "fabbrica",
+          "stabilimento",
+          "cantiere"
+        ]
+      }
+    },
+    "pl": {
+      "domain": {
+        "war": [
+          "wojna",
+          "konflikt",
+          "wojsko",
+          "armia",
+          "siły zbrojne",
+          "atak",
+          "nalot",
+          "rakieta",
+          "dron",
+          "ostrzał",
+          "bombardowanie",
+          "zawieszenie broni",
+          "front",
+          "ofensywa",
+          "żołnierze",
+          "ranni",
+          "zabici",
+          "walki"
+        ],
+        "crime": [
+          "policja",
+          "przestępczość",
+          "zbrodnia",
+          "morderstwo",
+          "aresztowanie",
+          "sąd",
+          "prokuratura",
+          "śledztwo",
+          "podejrzany",
+          "narkotyki",
+          "napad",
+          "oszustwo",
+          "korupcja",
+          "porwanie",
+          "więzienie",
+          "wyrok"
+        ],
+        "organized_crime": [
+          "przestępczość zorganizowana",
+          "kartel",
+          "mafia",
+          "gang",
+          "przemyt",
+          "handel ludźmi",
+          "narkobiznes",
+          "pranie pieniędzy",
+          "kokaina",
+          "heroina",
+          "fentanyl",
+          "handel bronią",
+          "sankcje",
+          "korupcja",
+          "sieć przestępcza"
+        ],
+        "logistics": [
+          "port",
+          "statek",
+          "kontenerowiec",
+          "ładunek",
+          "łańcuch dostaw",
+          "handel",
+          "fracht",
+          "kanał",
+          "suez",
+          "panama",
+          "morze czerwone",
+          "wąskie gardło",
+          "zator",
+          "rurociąg",
+          "kolej",
+          "ciężarówka",
+          "magazyn",
+          "paliwo",
+          "rafineria",
+          "zamknięcie"
+        ],
+        "equipment": [
+          "rakieta",
+          "dron",
+          "myśliwiec",
+          "czołg",
+          "radar",
+          "broń",
+          "obrona",
+          "kontrakt",
+          "przetarg",
+          "produkcja",
+          "prototyp",
+          "test",
+          "patent",
+          "półprzewodnik",
+          "chip",
+          "kontrola eksportu",
+          "stocznia",
+          "fabryka",
+          "dostawca"
+        ]
+      },
+      "types": {
+        "strike": [
+          "nalot",
+          "atak powietrzny",
+          "atak rakietowy",
+          "atak dronów",
+          "ostrzał",
+          "bombardowanie"
+        ],
+        "armed_clash": [
+          "walki",
+          "strzelanina",
+          "starcie",
+          "ofensywa"
+        ],
+        "casualty": [
+          "zabici",
+          "ranni",
+          "ofiary",
+          "śmierć"
+        ],
+        "ceasefire": [
+          "zawieszenie broni",
+          "rozejm",
+          "negocjacje"
+        ],
+        "mobilization": [
+          "mobilizacja",
+          "powołanie",
+          "rozmieszczenie"
+        ],
+        "arms_transfer": [
+          "dostawy broni",
+          "pomoc wojskowa"
+        ],
+        "displacement": [
+          "uchodźcy",
+          "przesiedleńcy",
+          "ewakuacja"
+        ],
+        "infrastructure_damage": [
+          "infrastruktura uszkodzona",
+          "elektrownia",
+          "most",
+          "blackout"
+        ],
+        "assault": [
+          "napaść",
+          "atak nożownika",
+          "bójka"
+        ],
+        "homicide": [
+          "morderstwo",
+          "zabójstwo",
+          "zwłoki"
+        ],
+        "kidnapping": [
+          "porwanie",
+          "zakładnik"
+        ],
+        "arrest": [
+          "aresztowanie",
+          "zatrzymanie",
+          "zatrzymany"
+        ],
+        "corruption": [
+          "korupcja",
+          "łapówka"
+        ],
+        "fraud": [
+          "oszustwo",
+          "pranie pieniędzy"
+        ],
+        "robbery": [
+          "napad",
+          "rozbój",
+          "włamanie"
+        ],
+        "market_activity": [
+          "rynek narkotyków",
+          "czarny rynek"
+        ],
+        "route": [
+          "szlak przemytniczy",
+          "trasa"
+        ],
+        "money_flow": [
+          "pranie pieniędzy",
+          "przepływy finansowe"
+        ],
+        "sanction": [
+          "sankcje",
+          "zamrożone aktywa"
+        ],
+        "indictment": [
+          "akt oskarżenia",
+          "oskarżony"
+        ],
+        "network_change": [
+          "gang",
+          "kartel",
+          "sieć przestępcza"
+        ],
+        "maritime_smuggling": [
+          "przemyt morski",
+          "kontener",
+          "port"
+        ],
+        "port_anomaly": [
+          "zator portowy",
+          "terminal"
+        ],
+        "chokepoint_disruption": [
+          "suez",
+          "panama",
+          "morze czerwone",
+          "hormuz",
+          "cieśnina"
+        ],
+        "vessel_anomaly": [
+          "kontenerowiec",
+          "tankowiec"
+        ],
+        "trade_flow_shift": [
+          "przepływ handlowy",
+          "eksport",
+          "import",
+          "przekierowanie"
+        ],
+        "infrastructure_disruption": [
+          "rurociąg",
+          "kolej",
+          "droga",
+          "most",
+          "kanał"
+        ],
+        "supply_shortage": [
+          "niedobór",
+          "brak dostaw"
+        ],
+        "strike_action": [
+          "strajk",
+          "pracownicy portu"
+        ],
+        "patent_filing": [
+          "patent",
+          "zgłoszenie patentowe"
+        ],
+        "contract_award": [
+          "kontrakt",
+          "umowa",
+          "zakup"
+        ],
+        "tender": [
+          "przetarg",
+          "zamówienie"
+        ],
+        "prototype": [
+          "prototyp",
+          "demonstrator"
+        ],
+        "test": [
+          "próba",
+          "lot testowy"
+        ],
+        "production": [
+          "produkcja",
+          "seria"
+        ],
+        "deployment": [
+          "rozmieszczenie",
+          "wdrożenie"
+        ],
+        "export_control": [
+          "kontrola eksportu"
+        ],
+        "facility": [
+          "fabryka",
+          "zakład",
+          "stocznia"
+        ]
+      }
+    },
+    "tr": {
+      "domain": {
+        "war": [
+          "savaş",
+          "çatışma",
+          "asker",
+          "ordu",
+          "silahlı kuvvetler",
+          "saldırı",
+          "hava saldırısı",
+          "füze",
+          "drone",
+          "topçu ateşi",
+          "bombardıman",
+          "ateşkes",
+          "cephe",
+          "taarruz",
+          "yaralı",
+          "ölü",
+          "çatışmalar"
+        ],
+        "crime": [
+          "polis",
+          "suç",
+          "cinayet",
+          "tutuklama",
+          "mahkeme",
+          "savcılık",
+          "soruşturma",
+          "şüpheli",
+          "uyuşturucu",
+          "soygun",
+          "dolandırıcılık",
+          "yolsuzluk",
+          "kaçırma",
+          "hapishane",
+          "ceza"
+        ],
+        "organized_crime": [
+          "organize suç",
+          "kartel",
+          "mafya",
+          "çete",
+          "kaçakçılık",
+          "insan ticareti",
+          "uyuşturucu ticareti",
+          "kara para aklama",
+          "kokain",
+          "eroin",
+          "fentanil",
+          "silah ticareti",
+          "yaptırımlar",
+          "yolsuzluk",
+          "suç ağı"
+        ],
+        "logistics": [
+          "liman",
+          "gemi",
+          "konteyner gemisi",
+          "kargo",
+          "tedarik zinciri",
+          "ticaret",
+          "navlun",
+          "kanal",
+          "süveyş",
+          "panama",
+          "kızıldeniz",
+          "darboğaz",
+          "tıkanıklık",
+          "boru hattı",
+          "demiryolu",
+          "kamyon",
+          "depo",
+          "yakıt",
+          "rafineri",
+          "kapanma"
+        ],
+        "equipment": [
+          "füze",
+          "drone",
+          "savaş uçağı",
+          "tank",
+          "radar",
+          "silah",
+          "savunma",
+          "sözleşme",
+          "ihale",
+          "üretim",
+          "prototip",
+          "test",
+          "patent",
+          "yarı iletken",
+          "çip",
+          "ihracat kontrolü",
+          "tersane",
+          "fabrika",
+          "tedarikçi"
+        ]
+      },
+      "types": {
+        "strike": [
+          "hava saldırısı",
+          "hava akını",
+          "füze saldırısı",
+          "drone saldırısı",
+          "bombardıman",
+          "topçu ateşi"
+        ],
+        "armed_clash": [
+          "silahlı çatışma",
+          "çatışmalar",
+          "taarruz"
+        ],
+        "casualty": [
+          "ölü",
+          "yaralı",
+          "can kaybı",
+          "kurban"
+        ],
+        "ceasefire": [
+          "ateşkes",
+          "mütareke",
+          "müzakereler"
+        ],
+        "mobilization": [
+          "seferberlik",
+          "asker sevkiyatı",
+          "konuşlandırma"
+        ],
+        "arms_transfer": [
+          "silah sevkiyatı",
+          "askeri yardım"
+        ],
+        "displacement": [
+          "mülteci",
+          "yerinden edilme",
+          "tahliye"
+        ],
+        "infrastructure_damage": [
+          "altyapı hasarı",
+          "elektrik santrali",
+          "köprü",
+          "kesinti"
+        ],
+        "assault": [
+          "bıçaklı saldırı",
+          "kavga",
+          "silahlı saldırı"
+        ],
+        "homicide": [
+          "cinayet",
+          "öldürme",
+          "ceset"
+        ],
+        "kidnapping": [
+          "kaçırma",
+          "rehin"
+        ],
+        "arrest": [
+          "tutuklama",
+          "gözaltı",
+          "tutuklandı"
+        ],
+        "corruption": [
+          "yolsuzluk",
+          "rüşvet"
+        ],
+        "fraud": [
+          "dolandırıcılık",
+          "kara para aklama"
+        ],
+        "robbery": [
+          "soygun",
+          "gasp",
+          "hırsızlık"
+        ],
+        "market_activity": [
+          "uyuşturucu pazarı",
+          "kara borsa"
+        ],
+        "route": [
+          "kaçakçılık rotası",
+          "güzergah"
+        ],
+        "money_flow": [
+          "kara para aklama",
+          "mali akış"
+        ],
+        "sanction": [
+          "yaptırım",
+          "dondurulmuş varlık"
+        ],
+        "indictment": [
+          "iddianame",
+          "sanık"
+        ],
+        "network_change": [
+          "çete",
+          "kartel",
+          "suç ağı"
+        ],
+        "maritime_smuggling": [
+          "deniz kaçakçılığı",
+          "konteyner",
+          "liman"
+        ],
+        "port_anomaly": [
+          "liman tıkanıklığı",
+          "terminal"
+        ],
+        "chokepoint_disruption": [
+          "süveyş",
+          "panama",
+          "kızıldeniz",
+          "hürmüz",
+          "boğaz"
+        ],
+        "vessel_anomaly": [
+          "konteyner gemisi",
+          "tanker"
+        ],
+        "trade_flow_shift": [
+          "ticaret akışı",
+          "ihracat",
+          "ithalat",
+          "yönlendirme"
+        ],
+        "infrastructure_disruption": [
+          "boru hattı",
+          "demiryolu",
+          "yol",
+          "köprü",
+          "kanal"
+        ],
+        "supply_shortage": [
+          "tedarik sıkıntısı",
+          "kıtlık"
+        ],
+        "strike_action": [
+          "grev",
+          "liman işçileri"
+        ],
+        "patent_filing": [
+          "patent",
+          "patent başvurusu"
+        ],
+        "contract_award": [
+          "sözleşme",
+          "anlaşma",
+          "satın alma"
+        ],
+        "tender": [
+          "ihale",
+          "tender"
+        ],
+        "prototype": [
+          "prototip",
+          "gösterici"
+        ],
+        "test": [
+          "deneme",
+          "uçuş testi"
+        ],
+        "production": [
+          "üretim",
+          "seri üretim"
+        ],
+        "deployment": [
+          "konuşlandırma",
+          "hizmete giriş"
+        ],
+        "export_control": [
+          "ihracat kontrolü"
+        ],
+        "facility": [
+          "fabrika",
+          "tesis",
+          "tersane"
+        ]
+      }
+    },
+    "he": {
+      "domain": {
+        "war": [
+          "מלחמה",
+          "סכסוך",
+          "צבא",
+          "כוחות",
+          "חיילים",
+          "תקיפה",
+          "תקיפה אווירית",
+          "טיל",
+          "מל\"ט",
+          "הפגזה",
+          "הפצצה",
+          "הפסקת אש",
+          "חזית",
+          "מתקפה",
+          "נפגעים",
+          "הרוגים",
+          "קרב"
+        ],
+        "crime": [
+          "משטרה",
+          "פשע",
+          "רצח",
+          "מעצר",
+          "בית משפט",
+          "פרקליטות",
+          "חקירה",
+          "חשוד",
+          "סמים",
+          "שוד",
+          "הונאה",
+          "שחיתות",
+          "חטיפה",
+          "כלא",
+          "עונש"
+        ],
+        "organized_crime": [
+          "פשע מאורגן",
+          "קרטל",
+          "מאפיה",
+          "כנופיה",
+          "הברחה",
+          "סחר בבני אדם",
+          "סחר בסמים",
+          "הלבנת הון",
+          "קוקאין",
+          "הרואין",
+          "פנטניל",
+          "סחר בנשק",
+          "סנקציות",
+          "שחיתות",
+          "רשת פשע"
+        ],
+        "logistics": [
+          "נמל",
+          "ספינה",
+          "אוניית מכולות",
+          "מטען",
+          "שרשרת אספקה",
+          "סחר",
+          "הובלה ימית",
+          "תעלה",
+          "סואץ",
+          "פנמה",
+          "הים האדום",
+          "צוואר בקבוק",
+          "עומס",
+          "צינור",
+          "מסילת ברזל",
+          "משאית",
+          "מחסן",
+          "דלק",
+          "בית זיקוק",
+          "סגירה",
+          "מכולות"
+        ],
+        "equipment": [
+          "טיל",
+          "מל\"ט",
+          "מטוס קרב",
+          "טנק",
+          "מכ\"ם",
+          "נשק",
+          "ביטחון",
+          "חוזה",
+          "מכרז",
+          "ייצור",
+          "אב טיפוס",
+          "ניסוי",
+          "פטנט",
+          "מוליך למחצה",
+          "שבב",
+          "בקרת יצוא",
+          "מספנה",
+          "מפעל",
+          "ספק"
+        ]
+      },
+      "types": {
+        "strike": [
+          "תקיפת טילים",
+          "תקיפת מל\"טים",
+          "הפגזה",
+          "הפצצה"
+        ],
+        "armed_clash": [
+          "קרב",
+          "חילופי אש",
+          "עימות",
+          "מתקפה"
+        ],
+        "casualty": [
+          "הרוגים",
+          "נפגעים",
+          "פצועים",
+          "קורבנות"
+        ],
+        "ceasefire": [
+          "הפסקת אש",
+          "רגיעה",
+          "משא ומתן"
+        ],
+        "mobilization": [
+          "גיוס",
+          "פריסה",
+          "תגבור"
+        ],
+        "arms_transfer": [
+          "אספקת נשק",
+          "סיוע צבאי"
+        ],
+        "displacement": [
+          "פליטים",
+          "עקורים",
+          "פינוי"
+        ],
+        "infrastructure_damage": [
+          "תשתית ניזוקה",
+          "תחנת כוח",
+          "גשר",
+          "הפסקת חשמל"
+        ],
+        "assault": [
+          "דקירה",
+          "קטטה",
+          "ירי"
+        ],
+        "homicide": [
+          "רצח",
+          "הריגה",
+          "גופה"
+        ],
+        "kidnapping": [
+          "חטיפה",
+          "בן ערובה"
+        ],
+        "arrest": [
+          "מעצר",
+          "עיכוב",
+          "נעצר"
+        ],
+        "corruption": [
+          "שחיתות",
+          "שוחד"
+        ],
+        "fraud": [
+          "הונאה",
+          "הלבנת הון"
+        ],
+        "robbery": [
+          "שוד",
+          "פריצה"
+        ],
+        "market_activity": [
+          "שוק הסמים",
+          "שוק שחור"
+        ],
+        "route": [
+          "נתיב הברחה",
+          "ציר"
+        ],
+        "money_flow": [
+          "הלבנת הון",
+          "זרימת כספים"
+        ],
+        "sanction": [
+          "סנקציות",
+          "נכסים מוקפאים"
+        ],
+        "indictment": [
+          "כתב אישום",
+          "נאשם"
+        ],
+        "network_change": [
+          "כנופיה",
+          "קרטל",
+          "רשת פשע"
+        ],
+        "maritime_smuggling": [
+          "הברחה ימית",
+          "מכולה",
+          "נמל"
+        ],
+        "port_anomaly": [
+          "עומס בנמל",
+          "מסוף",
+          "עומס מכולות"
+        ],
+        "chokepoint_disruption": [
+          "סואץ",
+          "פנמה",
+          "הים האדום",
+          "הורמוז",
+          "מיצר"
+        ],
+        "vessel_anomaly": [
+          "אוניית מכולות",
+          "מכלית"
+        ],
+        "trade_flow_shift": [
+          "זרימת סחר",
+          "יצוא",
+          "יבוא",
+          "סטייה"
+        ],
+        "infrastructure_disruption": [
+          "צינור",
+          "מסילת ברזל",
+          "כביש",
+          "גשר",
+          "תעלה"
+        ],
+        "supply_shortage": [
+          "מחסור באספקה",
+          "מחסור"
+        ],
+        "strike_action": [
+          "שביתה",
+          "עובדי נמל"
+        ],
+        "patent_filing": [
+          "פטנט",
+          "בקשת פטנט"
+        ],
+        "contract_award": [
+          "חוזה",
+          "הסכם",
+          "רכש"
+        ],
+        "tender": [
+          "מכרז"
+        ],
+        "prototype": [
+          "אב טיפוס"
+        ],
+        "test": [
+          "ניסוי",
+          "טיסת ניסוי"
+        ],
+        "production": [
+          "ייצור",
+          "ייצור סדרתי"
+        ],
+        "deployment": [
+          "פריסה",
+          "כניסה לשירות"
+        ],
+        "export_control": [
+          "בקרת יצוא"
+        ],
+        "facility": [
+          "מפעל",
+          "מספנה"
+        ]
+      }
+    },
+    "ko": {
+      "domain": {
+        "war": [
+          "전쟁",
+          "분쟁",
+          "군대",
+          "군",
+          "무력 충돌",
+          "공격",
+          "공습",
+          "미사일",
+          "드론",
+          "포격",
+          "폭격",
+          "휴전",
+          "전선",
+          "공세",
+          "군인",
+          "부상자",
+          "사망자",
+          "교전"
+        ],
+        "crime": [
+          "경찰",
+          "범죄",
+          "살인",
+          "체포",
+          "법원",
+          "검찰",
+          "수사",
+          "용의자",
+          "마약",
+          "강도",
+          "사기",
+          "부패",
+          "납치",
+          "교도소",
+          "선고"
+        ],
+        "organized_crime": [
+          "조직범죄",
+          "카르텔",
+          "마피아",
+          "갱단",
+          "밀수",
+          "인신매매",
+          "마약 거래",
+          "자금세탁",
+          "코카인",
+          "헤로인",
+          "펜타닐",
+          "무기 거래",
+          "제재",
+          "부패",
+          "범죄 조직"
+        ],
+        "logistics": [
+          "항구",
+          "선박",
+          "컨테이너선",
+          "화물",
+          "공급망",
+          "무역",
+          "해운",
+          "운하",
+          "수에즈",
+          "파나마",
+          "홍해",
+          "병목",
+          "정체",
+          "파이프라인",
+          "철도",
+          "트럭",
+          "창고",
+          "연료",
+          "정유",
+          "폐쇄"
+        ],
+        "equipment": [
+          "미사일",
+          "드론",
+          "전투기",
+          "전차",
+          "레이더",
+          "무기",
+          "국방",
+          "계약",
+          "입찰",
+          "생산",
+          "시제품",
+          "시험",
+          "특허",
+          "반도체",
+          "칩",
+          "수출 통제",
+          "조선소",
+          "공장",
+          "공급업체"
+        ]
+      },
+      "types": {
+        "strike": [
+          "공습",
+          "공중 공격",
+          "미사일 공격",
+          "드론 공격",
+          "포격",
+          "폭격"
+        ],
+        "armed_clash": [
+          "교전",
+          "총격전",
+          "충돌",
+          "공세"
+        ],
+        "casualty": [
+          "사망자",
+          "부상자",
+          "사상자",
+          "희생자"
+        ],
+        "ceasefire": [
+          "휴전",
+          "정전",
+          "협상"
+        ],
+        "mobilization": [
+          "동원",
+          "징집",
+          "배치"
+        ],
+        "arms_transfer": [
+          "무기 공급",
+          "군사 지원"
+        ],
+        "displacement": [
+          "난민",
+          "이재민",
+          "대피"
+        ],
+        "infrastructure_damage": [
+          "인프라 피해",
+          "발전소",
+          "교량",
+          "정전"
+        ],
+        "assault": [
+          "폭행",
+          "흉기 공격",
+          "난투",
+          "총격"
+        ],
+        "homicide": [
+          "살인",
+          "살해",
+          "시신"
+        ],
+        "kidnapping": [
+          "납치",
+          "인질"
+        ],
+        "arrest": [
+          "체포",
+          "구속",
+          "검거"
+        ],
+        "corruption": [
+          "부패",
+          "뇌물"
+        ],
+        "fraud": [
+          "사기",
+          "자금세탁"
+        ],
+        "robbery": [
+          "강도",
+          "절도",
+          "침입"
+        ],
+        "market_activity": [
+          "마약 시장",
+          "암시장"
+        ],
+        "route": [
+          "밀수 경로",
+          "운송로"
+        ],
+        "money_flow": [
+          "자금세탁",
+          "자금 흐름"
+        ],
+        "sanction": [
+          "제재",
+          "자산 동결"
+        ],
+        "indictment": [
+          "기소",
+          "피고인"
+        ],
+        "network_change": [
+          "갱단",
+          "카르텔",
+          "범죄 조직"
+        ],
+        "maritime_smuggling": [
+          "해상 밀수",
+          "컨테이너",
+          "항구"
+        ],
+        "port_anomaly": [
+          "항만 정체",
+          "터미널"
+        ],
+        "chokepoint_disruption": [
+          "수에즈",
+          "파나마",
+          "홍해",
+          "호르무즈",
+          "해협"
+        ],
+        "vessel_anomaly": [
+          "컨테이너선",
+          "유조선"
+        ],
+        "trade_flow_shift": [
+          "무역 흐름",
+          "수출",
+          "수입",
+          "우회"
+        ],
+        "infrastructure_disruption": [
+          "파이프라인",
+          "철도",
+          "도로",
+          "교량",
+          "운하"
+        ],
+        "supply_shortage": [
+          "공급 부족",
+          "부족"
+        ],
+        "strike_action": [
+          "파업",
+          "항만 노동자"
+        ],
+        "patent_filing": [
+          "특허",
+          "특허 출원"
+        ],
+        "contract_award": [
+          "계약",
+          "협정",
+          "조달"
+        ],
+        "tender": [
+          "입찰",
+          "공고"
+        ],
+        "prototype": [
+          "시제품",
+          "프로토타입"
+        ],
+        "test": [
+          "시험",
+          "시험 비행"
+        ],
+        "production": [
+          "생산",
+          "양산"
+        ],
+        "deployment": [
+          "배치",
+          "실전 배치"
+        ],
+        "export_control": [
+          "수출 통제"
+        ],
+        "facility": [
+          "공장",
+          "시설",
+          "조선소"
+        ]
+      }
+    },
+    "ja": {
+      "domain": {
+        "war": [
+          "防衛",
+          "自衛隊",
+          "安全保障",
+          "領空",
+          "領海",
+          "軍事的",
+          "弾道ミサイル",
+          "巡航ミサイル",
+          "攻撃",
+          "侵攻",
+          "停戦",
+          "戦闘",
+          "空爆",
+          "砲撃"
+        ],
+        "crime": [
+          "警察",
+          "犯罪",
+          "殺人",
+          "逮捕",
+          "裁判",
+          "検察",
+          "捜査",
+          "容疑者",
+          "薬物",
+          "強盗",
+          "詐欺",
+          "汚職",
+          "誘拐",
+          "刑務所",
+          "判決"
+        ],
+        "organized_crime": [
+          "組織犯罪",
+          "カルテル",
+          "マフィア",
+          "暴力団",
+          "密輸",
+          "人身売買",
+          "麻薬取引",
+          "資金洗浄",
+          "コカイン",
+          "ヘロイン",
+          "フェンタニル",
+          "武器取引",
+          "制裁",
+          "汚職",
+          "ネットワーク"
+        ],
+        "logistics": [
+          "港湾",
+          "港",
+          "船舶",
+          "コンテナ船",
+          "貨物",
+          "サプライチェーン",
+          "貿易",
+          "海運",
+          "運河",
+          "スエズ",
+          "パナマ",
+          "紅海",
+          "ボトルネック",
+          "渋滞",
+          "パイプライン",
+          "鉄道",
+          "トラック",
+          "倉庫",
+          "燃料",
+          "製油所",
+          "閉鎖",
+          "入港",
+          "寄港"
+        ],
+        "equipment": [
+          "ミサイル",
+          "ドローン",
+          "戦闘機",
+          "戦車",
+          "レーダー",
+          "兵器",
+          "防衛",
+          "契約",
+          "入札",
+          "生産",
+          "試作機",
+          "試験",
+          "特許",
+          "半導体",
+          "チップ",
+          "輸出管理",
+          "造船所",
+          "工場",
+          "サプライヤー"
+        ],
+        "elections": [
+          "候補者",
+          "投票",
+          "選挙",
+          "選挙区",
+          "開票"
+        ]
+      },
+      "types": {
+        "strike": [
+          "空爆",
+          "ミサイル攻撃",
+          "ドローン攻撃",
+          "砲撃",
+          "爆撃"
+        ],
+        "armed_clash": [
+          "戦闘",
+          "交戦",
+          "衝突",
+          "攻勢"
+        ],
+        "casualty": [
+          "死亡",
+          "負傷",
+          "犠牲"
+        ],
+        "ceasefire": [
+          "停戦",
+          "休戦",
+          "交渉"
+        ],
+        "mobilization": [
+          "動員",
+          "徴兵",
+          "配備"
+        ],
+        "arms_transfer": [
+          "武器供与",
+          "軍事支援"
+        ],
+        "displacement": [
+          "難民",
+          "避難民",
+          "避難"
+        ],
+        "infrastructure_damage": [
+          "インフラ損傷",
+          "発電所",
+          "橋",
+          "停電"
+        ],
+        "assault": [
+          "暴行",
+          "刺傷",
+          "乱闘",
+          "銃撃"
+        ],
+        "homicide": [
+          "殺人",
+          "殺害",
+          "遺体"
+        ],
+        "kidnapping": [
+          "誘拐",
+          "人質"
+        ],
+        "arrest": [
+          "逮捕",
+          "拘束",
+          "検挙"
+        ],
+        "corruption": [
+          "汚職",
+          "賄賂"
+        ],
+        "fraud": [
+          "詐欺",
+          "資金洗浄"
+        ],
+        "robbery": [
+          "強盗",
+          "窃盗",
+          "侵入"
+        ],
+        "market_activity": [
+          "麻薬市場",
+          "闇市場"
+        ],
+        "route": [
+          "密輸ルート",
+          "輸送路"
+        ],
+        "money_flow": [
+          "資金洗浄",
+          "資金の流れ"
+        ],
+        "sanction": [
+          "制裁",
+          "資産凍結"
+        ],
+        "indictment": [
+          "起訴",
+          "被告"
+        ],
+        "network_change": [
+          "組織",
+          "暴力団",
+          "カルテル"
+        ],
+        "maritime_smuggling": [
+          "海上密輸",
+          "コンテナ",
+          "港"
+        ],
+        "port_anomaly": [
+          "港湾渋滞",
+          "ターミナル"
+        ],
+        "chokepoint_disruption": [
+          "スエズ",
+          "パナマ",
+          "紅海",
+          "ホルムズ",
+          "海峡"
+        ],
+        "vessel_anomaly": [
+          "コンテナ船",
+          "タンカー",
+          "入港",
+          "寄港",
+          "護衛艦"
+        ],
+        "trade_flow_shift": [
+          "貿易流",
+          "輸出",
+          "輸入",
+          "迂回"
+        ],
+        "infrastructure_disruption": [
+          "パイプライン",
+          "鉄道",
+          "道路",
+          "橋",
+          "運河"
+        ],
+        "supply_shortage": [
+          "供給不足",
+          "不足"
+        ],
+        "strike_action": [
+          "ストライキ",
+          "港湾労働者"
+        ],
+        "patent_filing": [
+          "特許",
+          "特許出願"
+        ],
+        "contract_award": [
+          "契約",
+          "合意",
+          "調達"
+        ],
+        "tender": [
+          "入札",
+          "公示"
+        ],
+        "prototype": [
+          "試作機",
+          "プロトタイプ"
+        ],
+        "test": [
+          "試験",
+          "試験飛行"
+        ],
+        "production": [
+          "生産",
+          "量産"
+        ],
+        "deployment": [
+          "配備",
+          "実戦配備"
+        ],
+        "export_control": [
+          "輸出管理"
+        ],
+        "facility": [
+          "工場",
+          "施設",
+          "造船所"
+        ]
+      }
+    },
+    "en": {
+      "domain": {
+        "elections": [
+          "ballot",
+          "campaign trail",
+          "election",
+          "election day",
+          "electoral",
+          "electoral commission",
+          "polling",
+          "vote counting"
+        ]
+      },
+      "types": {}
+    },
+    "zh": {
+      "domain": {
+        "elections": [
+          "公投",
+          "大选",
+          "开票",
+          "投票",
+          "竞选",
+          "选举",
+          "选举委员会",
+          "选情"
+        ]
+      },
+      "types": {}
+    },
+    "ru": {
+      "domain": {
+        "elections": [
+          "выборы",
+          "голосование",
+          "избирательный",
+          "избирком",
+          "плебисцит"
+        ]
+      },
+      "types": {}
+    },
+    "fr": {
+      "domain": {
+        "elections": [
+          "bureau de vote",
+          "campagne",
+          "candidat",
+          "investiture",
+          "référendum",
+          "élection",
+          "électoral"
+        ]
+      },
+      "types": {}
+    },
+    "es": {
+      "domain": {
+        "elections": [
+          "campaña",
+          "candidato",
+          "elecciones",
+          "electoral",
+          "referéndum",
+          "votación"
+        ]
+      },
+      "types": {}
+    },
+    "pt": {
+      "domain": {
+        "elections": [
+          "campanha",
+          "candidato",
+          "eleitoral",
+          "eleições",
+          "referendo",
+          "votação"
+        ]
+      },
+      "types": {}
+    },
+    "ar": {
+      "domain": {
+        "elections": [
+          "اقتراع",
+          "اللجنة الانتخابية",
+          "انتخابات",
+          "تصويت",
+          "ملتقى"
+        ]
+      },
+      "types": {}
+    }
+  }
+}
